@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://galyminsky.github.io/enot/sitemap.xml
